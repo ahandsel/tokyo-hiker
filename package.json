@@ -38,7 +38,7 @@
     "@prettier/plugin-xml": "^3.4.2",
     "@vite-pwa/assets-generator": "^2.0.0",
     "@vite-pwa/vitepress": "^2.0.3",
-    "glob": "^14.0.6",
+    "glob": "^14.0.7",
     "gray-matter": "^4.0.3",
     "init": "^0.1.2",
     "js-yaml": "^5.5.0",
