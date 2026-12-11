@@ -180,10 +180,10 @@ importers:
         version: 1.1.5
       '@nolebase/vitepress-plugin-enhanced-readabilities':
         specifier: ^2.21.1
-        version: 2.21.1(vitepress@2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.2))(vue@3.5.45)
+        version: 2.21.1(vitepress@2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.4))(vue@3.5.45)
       '@nolebase/vitepress-plugin-meta':
         specifier: ^2.21.1
-        version: 2.21.1(vitepress@2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.2))
+        version: 2.21.1(vitepress@2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.4))
       '@prettier/plugin-xml':
         specifier: ^3.4.2
         version: 3.4.2(prettier@3.10.1)
@@ -192,7 +192,7 @@ importers:
         version: 2.0.0
       '@vite-pwa/vitepress':
         specifier: ^2.0.3
-        version: 2.0.3(@vite-pwa/assets-generator@2.0.0)(magicast@0.5.5)(rolldown@1.2.19)(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.2))(vitepress@2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.2))
+        version: 2.0.3(@vite-pwa/assets-generator@2.0.0)(magicast@0.5.5)(rolldown@1.2.19)(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.4))(vitepress@2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.4))
       glob:
         specifier: ^14.0.6
         version: 14.0.6
@@ -240,10 +240,10 @@ importers:
         version: 4.1.0(prettier@3.10.1)
       vite-plugin-pwa:
         specifier: ^2.0.0
-        version: 2.0.0(@vite-pwa/assets-generator@2.0.0)(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.2))(workbox-build@7.4.1)(workbox-window@7.4.1)
+        version: 2.0.0(@vite-pwa/assets-generator@2.0.0)(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.4))(workbox-build@7.4.1)(workbox-window@7.4.1)
       vitepress:
         specifier: 2.0.0-alpha.21
-        version: 2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.2)
+        version: 2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.4)
       vitepress-mermaid-renderer:
         specifier: ^1.2.3
         version: 1.2.3(mermaid@12.3.0)(vue@3.5.45)
@@ -3939,8 +3939,8 @@ packages:
     resolution: {integrity: sha512-G13vtMYPT/J8A4X2SjdtBTphZlrp1gKv6hZiOjw14RCWg6GbHuQBGtjlx75xLbYV/wEc0D7G5K4rxKP/cXk8Bw==}
     engines: {node: '>=10'}
 
-  terser@5.51.2:
-    resolution: {integrity: sha512-bWnjSNscmuI+GJze6ZupnHP8G/cTcsJF+bXCeQknk2SHQsgbNJnLrqiH9jZ2W4STPVXH2mDKKRX3iwPhc9Cn/Q==}
+  terser@5.51.4:
+    resolution: {integrity: sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -5188,27 +5188,27 @@ snapshots:
       '@nodelib/fs.scandir': 2.1.5
       fastq: 1.20.3
 
-  '@nolebase/ui@2.21.1(vitepress@2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.2))(vue@3.5.45)':
+  '@nolebase/ui@2.21.1(vitepress@2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.4))(vue@3.5.45)':
     dependencies:
       '@iconify-json/octicon': 1.2.40
       less: 4.9.1
-      vitepress: 2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.2)
+      vitepress: 2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.4)
       vue: 3.5.45
     transitivePeerDependencies:
       - supports-color
 
-  '@nolebase/vitepress-plugin-enhanced-readabilities@2.21.1(vitepress@2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.2))(vue@3.5.45)':
+  '@nolebase/vitepress-plugin-enhanced-readabilities@2.21.1(vitepress@2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.4))(vue@3.5.45)':
     dependencies:
       '@iconify-json/carbon': 1.2.30
       '@iconify-json/icon-park-outline': 1.2.4
-      '@nolebase/ui': 2.21.1(vitepress@2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.2))(vue@3.5.45)
+      '@nolebase/ui': 2.21.1(vitepress@2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.4))(vue@3.5.45)
       less: 4.9.1
-      vitepress: 2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.2)
+      vitepress: 2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.4)
     transitivePeerDependencies:
       - supports-color
       - vue
 
-  '@nolebase/vitepress-plugin-meta@2.21.1(vitepress@2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.2))':
+  '@nolebase/vitepress-plugin-meta@2.21.1(vitepress@2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.4))':
     dependencies:
       defu: 6.1.7
       hast-util-select: 6.0.4
@@ -5219,7 +5219,7 @@ snapshots:
       unified: 11.0.5
       unist-util-remove: 4.0.0
       unist-util-remove-position: 5.0.0
-      vitepress: 2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.2)
+      vitepress: 2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.4)
 
   '@oozcitak/dom@2.0.2':
     dependencies:
@@ -5353,7 +5353,7 @@ snapshots:
     dependencies:
       serialize-javascript: 7.1.4
       smob: 1.6.2
-      terser: 5.51.2
+      terser: 5.51.4
     optionalDependencies:
       rollup: 4.68.4
 
@@ -5735,15 +5735,15 @@ snapshots:
 
   '@ungap/structured-clone@1.4.0': {}
 
-  '@unplugin-pwa/core@0.0.5(@vite-pwa/assets-generator@2.0.0)(magicast@0.5.5)(rolldown@1.2.19)(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.2))':
+  '@unplugin-pwa/core@0.0.5(@vite-pwa/assets-generator@2.0.0)(magicast@0.5.5)(rolldown@1.2.19)(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.4))':
     dependencies:
-      '@vite-pwa/workbox-build': 8.0.15(magicast@0.5.5)(rolldown@1.2.19)(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.2))
+      '@vite-pwa/workbox-build': 8.0.15(magicast@0.5.5)(rolldown@1.2.19)(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.4))
       '@vite-pwa/workbox-window': 8.0.15
       hookable: 6.1.2
     optionalDependencies:
       '@vite-pwa/assets-generator': 2.0.0
       rolldown: 1.2.19
-      vite: 8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.2)
+      vite: 8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.4)
     transitivePeerDependencies:
       - '@rspack/core'
       - magicast
@@ -5752,19 +5752,19 @@ snapshots:
 
   '@unplugin-pwa/inspector@0.0.5': {}
 
-  '@unplugin-pwa/vite@0.0.5(@vite-pwa/assets-generator@2.0.0)(magicast@0.5.5)(rolldown@1.2.19)(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.2))':
+  '@unplugin-pwa/vite@0.0.5(@vite-pwa/assets-generator@2.0.0)(magicast@0.5.5)(rolldown@1.2.19)(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.4))':
     dependencies:
       '@rolldown/pluginutils': 1.1.1
-      '@unplugin-pwa/core': 0.0.5(@vite-pwa/assets-generator@2.0.0)(magicast@0.5.5)(rolldown@1.2.19)(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.2))
+      '@unplugin-pwa/core': 0.0.5(@vite-pwa/assets-generator@2.0.0)(magicast@0.5.5)(rolldown@1.2.19)(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.4))
       '@unplugin-pwa/inspector': 0.0.5
-      '@vite-pwa/workbox-build': 8.0.15(magicast@0.5.5)(rolldown@1.2.19)(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.2))
+      '@vite-pwa/workbox-build': 8.0.15(magicast@0.5.5)(rolldown@1.2.19)(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.4))
       '@vite-pwa/workbox-swkit': 8.0.15
       '@vite-pwa/workbox-window': 8.0.15
     optionalDependencies:
       '@vite-pwa/assets-generator': 2.0.0
       magicast: 0.5.5
       rolldown: 1.2.19
-      vite: 8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.2)
+      vite: 8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.4)
     transitivePeerDependencies:
       - '@rspack/core'
       - typescript
@@ -5786,15 +5786,15 @@ snapshots:
     transitivePeerDependencies:
       - '@types/node'
 
-  '@vite-pwa/vitepress@2.0.3(@vite-pwa/assets-generator@2.0.0)(magicast@0.5.5)(rolldown@1.2.19)(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.2))(vitepress@2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.2))':
+  '@vite-pwa/vitepress@2.0.3(@vite-pwa/assets-generator@2.0.0)(magicast@0.5.5)(rolldown@1.2.19)(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.4))(vitepress@2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.4))':
     dependencies:
-      '@unplugin-pwa/core': 0.0.5(@vite-pwa/assets-generator@2.0.0)(magicast@0.5.5)(rolldown@1.2.19)(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.2))
+      '@unplugin-pwa/core': 0.0.5(@vite-pwa/assets-generator@2.0.0)(magicast@0.5.5)(rolldown@1.2.19)(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.4))
       '@unplugin-pwa/inspector': 0.0.5
-      '@unplugin-pwa/vite': 0.0.5(@vite-pwa/assets-generator@2.0.0)(magicast@0.5.5)(rolldown@1.2.19)(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.2))
-      '@vite-pwa/workbox-build': 8.0.15(magicast@0.5.5)(rolldown@1.2.19)(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.2))
+      '@unplugin-pwa/vite': 0.0.5(@vite-pwa/assets-generator@2.0.0)(magicast@0.5.5)(rolldown@1.2.19)(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.4))
+      '@vite-pwa/workbox-build': 8.0.15(magicast@0.5.5)(rolldown@1.2.19)(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.4))
       '@vite-pwa/workbox-swkit': 8.0.15
       '@vite-pwa/workbox-window': 8.0.15
-      vitepress: 2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.2)
+      vitepress: 2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.4)
     optionalDependencies:
       '@vite-pwa/assets-generator': 2.0.0
       magicast: 0.5.5
@@ -5805,7 +5805,7 @@ snapshots:
       - vite
       - webpack
 
-  '@vite-pwa/workbox-build@8.0.15(magicast@0.5.5)(rolldown@1.2.19)(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.2))':
+  '@vite-pwa/workbox-build@8.0.15(magicast@0.5.5)(rolldown@1.2.19)(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.4))':
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@vite-pwa/workbox-swkit': 8.0.15
@@ -5819,7 +5819,7 @@ snapshots:
     optionalDependencies:
       magicast: 0.5.5
       rolldown: 1.2.19
-      vite: 8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.2)
+      vite: 8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.4)
     transitivePeerDependencies:
       - typescript
 
@@ -5831,10 +5831,10 @@ snapshots:
     dependencies:
       '@types/trusted-types': 2.0.7
 
-  '@vitejs/plugin-vue@6.0.11(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.2))(vue@3.5.45)':
+  '@vitejs/plugin-vue@6.0.11(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.4))(vue@3.5.45)':
     dependencies:
       '@rolldown/pluginutils': 1.1.1
-      vite: 8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.2)
+      vite: 8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.4)
       vue: 3.5.45
 
   '@vue/compiler-core@3.5.45':
@@ -8303,7 +8303,7 @@ snapshots:
       type-fest: 0.16.0
       unique-string: 2.0.0
 
-  terser@5.51.2:
+  terser@5.51.4:
     dependencies:
       '@jridgewell/source-map': 0.3.11
       acorn: 8.19.0
@@ -8509,12 +8509,12 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.4
 
-  vite-plugin-pwa@2.0.0(@vite-pwa/assets-generator@2.0.0)(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.2))(workbox-build@7.4.1)(workbox-window@7.4.1):
+  vite-plugin-pwa@2.0.0(@vite-pwa/assets-generator@2.0.0)(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.4))(workbox-build@7.4.1)(workbox-window@7.4.1):
     dependencies:
       debug: 4.4.3
       pretty-bytes: 6.1.1
       tinyglobby: 0.2.17
-      vite: 8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.2)
+      vite: 8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.4)
       workbox-build: 7.4.1
       workbox-window: 7.4.1
     optionalDependencies:
@@ -8522,7 +8522,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.2):
+  vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.4):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -8533,7 +8533,7 @@ snapshots:
       fsevents: 2.3.3
       jiti: 2.7.0
       less: 4.9.1
-      terser: 5.51.2
+      terser: 5.51.4
 
   vitepress-mermaid-renderer@1.2.3(mermaid@12.3.0)(vue@3.5.45):
     dependencies:
@@ -8546,7 +8546,7 @@ snapshots:
       gray-matter: 4.0.3
       qsu: 1.100.0
 
-  vitepress@2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.2):
+  vitepress@2.0.0-alpha.21(jiti@2.7.0)(less@4.9.1)(postcss@8.5.33)(terser@5.51.4):
     dependencies:
       '@docsearch/css': 4.7.1
       '@docsearch/js': 4.7.1
@@ -8554,7 +8554,7 @@ snapshots:
       '@iconify-json/simple-icons': 1.2.102
       '@shikijs/transformers': 4.6.0
       '@types/markdown-it': 14.2.0
-      '@vitejs/plugin-vue': 6.0.11(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.2))(vue@3.5.45)
+      '@vitejs/plugin-vue': 6.0.11(vite@8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.4))(vue@3.5.45)
       '@vue/devtools-api': 8.2.1
       '@vue/shared': 3.5.45
       '@vueuse/core': 15.0.0(vue@3.5.45)
@@ -8563,7 +8563,7 @@ snapshots:
       mark.js: 8.11.1
       minisearch: 7.2.0
       shiki: 4.6.0
-      vite: 8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.2)
+      vite: 8.3.8(jiti@2.7.0)(less@4.9.1)(terser@5.51.4)
       vue: 3.5.45
     optionalDependencies:
       postcss: 8.5.33
